@@ -1,0 +1,6 @@
+
+input_path: "/content/entregas_productos_prueba.csv"
+output_path: "/content/output"
+start_date: "20250101"
+end_date: "20250630"
+pais: '["GT","EC","PE","SV","HN","JM"]'
